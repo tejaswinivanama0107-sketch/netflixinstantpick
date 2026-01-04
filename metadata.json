@@ -1,0 +1,7 @@
+{
+  "name": "Netflix AI: Instant Pick",
+  "description": "A cinematic, zero-spoiler AI feature prototype for Netflix that helps users decide what to watch during mealtime with minimal effort.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
